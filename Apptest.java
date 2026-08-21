@@ -1,6 +1,6 @@
 package com.example;
 
-public class AppTest {
+public class Apptest {
 
     public static void main(String[] args) {
 
